@@ -171,7 +171,7 @@ Follow these steps to run StockSavor locally.
 **Step 1: Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/stocksavor.git
+git clone https://github.com/243561-blip/stocksavor.git
 cd stocksavor
 ```
 
